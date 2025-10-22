@@ -1,16 +1,37 @@
-# React + Vite
+# Food Product App 🍔🛒
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern React.js project that allows users to browse food products, search by name or barcode, sort, filter by category, and manage a shopping cart.  
 
-Currently, two official plugins are available:
+Built with **React.js**, **Tailwind CSS**, and **Axios**. Data is fetched from [OpenFoodFacts API](https://world.openfoodfacts.org/).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## Features 🚀
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Browse a list of food products with images, categories, ingredients, and nutrition grades.
+- Search products by name or barcode.
+- Sort products (A to Z, Z to A).
+- Filter products by category (beverages, dairy, snacks, etc.).
+- Infinite scroll / Load More functionality.
+- Product detail page with full ingredients, nutritional info, and labels (vegan, gluten-free, etc.).
+- Add, remove, and adjust quantity in the shopping cart.
+- Clear cart functionality.
+- Responsive design for desktop and mobile.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack 🛠️
+
+- **Frontend:** React.js, Tailwind CSS  
+- **Data Fetching:** Axios  
+- **Routing:** React Router  
+- **State Management:** React Context API
+- **API:** OpenFoodFacts API  
+
+---
+
+## Installation 💻
+
+1. Clone the repository:
+```bash
+git clone https://github.com/dhannu-dev/food-product-app.git
